@@ -87,7 +87,7 @@ Ensure you can reproduce the issue and know which processes to profile.
     Example:
     _$instruments -l 30000 -t Time\ Profile -p 1699_
 
-2. After Instruments is finished profiling, it will save a \*.trace file and print out it&#39;s full file path.
+2. After Instruments is finished profiling, it will save a \*.trace file and print out its full file path.
 3. Open the \*.trace file
 4. From the "Heaviest Stack Trace" view, select the last item to expand the symbol call tree
 
