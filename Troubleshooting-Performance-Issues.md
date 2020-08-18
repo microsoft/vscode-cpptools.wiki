@@ -78,7 +78,7 @@ Ensure you can reproduce the issue and know which processes to profile.
 
     ![screenshot that shows cpptools and cpptools-srv processes on MacOS](https://user-images.githubusercontent.com/44306969/90563811-2eb25700-e159-11ea-94ad-038817c48242.png)
 
-4. Get the PID of **cpptools** or **cpptools-srv**. To get the PID of **cpptools**, use the Activity Monitory app. To get the PID of a **cpptools-srv** process of an active source file, run the " **C/C++: Log Diagnostics**" command in VS Code, then look for the PID ("Process ID") in the output log.
+4. Get the PID of **cpptools** or **cpptools-srv**. To get the PID of **cpptools**, use the Activity Monitor app. To get the PID of a **cpptools-srv** process of an active source file, run the " **C/C++: Log Diagnostics**" command in VS Code, then look for the PID ("Process ID") in the output log.
 
 ### Profile the extension process while reproducing the issue
 
