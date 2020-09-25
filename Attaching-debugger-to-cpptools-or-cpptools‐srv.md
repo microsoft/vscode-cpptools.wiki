@@ -89,5 +89,6 @@ On Mac (full launch.json file):
 **On Mac**, if these instructions do not work to attach to a process to collect info on excessive memory or CPU use:
 * run the following in a terminal window to attach lldb: `lldb -p <PID of process to debug>`
 * Then run the following command in lldb to output all stacks: `bt all`
-* Reports should be generated at the following path as crashes occur: `~/Library/Logs/DiagnosticReports`
+* If the program exits out after attaching you're hitting issue https://github.com/microsoft/vscode-cpptools/issues/6151, which we're working on fixing.
+* Reports may also be generated at the following path as crashes occur: `~/Library/Logs/DiagnosticReports`
 
