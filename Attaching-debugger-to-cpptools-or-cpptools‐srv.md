@@ -78,7 +78,7 @@ On Mac (full launch.json file):
 
 ![2](https://user-images.githubusercontent.com/16143955/93275676-5f92a580-f772-11ea-86d3-935e4f44d9e1.png)
 
-* If the issue you are repro’ing is a crash, attach first, then repro the crash.  The debugger should break in when the crash occurs.  Right-click on a function within the call stack and select "Copy Call Stack".  Provide this stack when reporting the issue in the cpptools Github repo.
+* If the issue you are repro’ing is a crash, attach first, then repro the crash.  The debugger should break in when the crash occurs.  Right-click on a function within the call stack and select "Copy Call Stack".  Provide this stack when reporting the issue in the cpptools Github repo.  If the issue is an IntelliSense crash with cpptools-srv, you should be able to comment out (or `#if 0`) the code, attach to cpptools-srv, and then uncomment the code to repro the crash.
 
 ![3](https://user-images.githubusercontent.com/16143955/93276891-b3eb5480-f775-11ea-85de-e5eb4fd3245c.PNG)
 
