@@ -4,7 +4,8 @@ Attaching a debugger to cpptools or cpptools-srv processes, allows Vs Code to pr
 * In VS Code, open the folder or workspace to use to repro the issue.
 * Create or edit .vscode/launch.json.
 * Add the following ‘attach’ configuration to launch.json.
-    * Note that full paths to `cpptools` and `cpptools-srv` will be different on your machine and should be edited before attempting to attach to the process.
+
+> Note that full paths to `cpptools` and `cpptools-srv` will be different on your machine and should be edited before attempting to attach to the process.
 
 On Windows (full launch.json file):
 ```
