@@ -1,6 +1,6 @@
 This Wiki page contains information for the following error:
 
-> Windows C++ Debugging is supported only in Microsoft versions of VS Code. See https://aka.ms/VSCode-CppDbgLicense for more information.
+> Windows C++ Debugging is supported only in Microsoft versions of VS Code. See https://aka.ms/VSCode-CppVsDbgLicense for more information.
 
 ## What does this error mean?
 
