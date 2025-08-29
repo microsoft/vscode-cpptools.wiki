@@ -15,5 +15,6 @@ This setting tells the C++ extension not to process the folders specified. Folde
 
 ### Other things to consider
 * Don't open your file system's root folder.
+* Beware of symlinks that link to folders outside of the workspace.
 * For large projects, consider opening only the folders you need in a [multi-root workspace](https://code.visualstudio.com/docs/editing/workspaces/multi-root-workspaces).
 * You can also narrow down the number of folders to include using the `includePath` and `browse.path` properties in your `c_cpp_properties.json` [configuration file](https://code.visualstudio.com/docs/cpp/customize-cpp-settings).
